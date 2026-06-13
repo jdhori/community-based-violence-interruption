@@ -1,0 +1,10 @@
+# Original source PDF — not redistributed; only the accessible editions are published.
+AVCJIReport_Community-BasedViolenceInterruptionPublicSafety_Buggs_v2.pdf
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor / tooling
+.claude/
+.DS_Store
